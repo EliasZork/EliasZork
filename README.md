@@ -114,11 +114,16 @@ Passionate about technology, software architecture, database engineering and cre
 
 ---
 
-## 📈 Contribution Activity
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=EliasZork&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&hide_border=true"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EliasZork/EliasZork/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EliasZork/EliasZork/output/snake.svg"/>
+  <img alt="GitHub Contribution Snake" width="100%" src="https://raw.githubusercontent.com/EliasZork/EliasZork/output/snake.svg"/>
+</picture>
 
 </div>
 
